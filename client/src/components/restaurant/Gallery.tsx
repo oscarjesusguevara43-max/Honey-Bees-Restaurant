@@ -1,19 +1,33 @@
 import { useState } from "react";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Maximize2 } from "lucide-react";
-import interiorImage from "@assets/generated_images/elegant_restaurant_interior.png";
-import dessertImage from "@assets/generated_images/gourmet_dessert_with_honey.png";
-import heroImage from "@assets/generated_images/signature_honey_glazed_dish_for_hero_section.png";
-import chefImage from "@assets/generated_images/professional_chef_portrait.png";
+import img1 from "@assets/galeria_1.jpg";
+import img2 from "@assets/galeria_2.jpg";
+import img3 from "@assets/galeria_3.jpg";
+import img4 from "@assets/galeria_4.jpg";
+import img5 from "@assets/galeria_5.jpg";
+import img6 from "@assets/galeria_6.jpg";
+import img7 from "@assets/galeria_7.jpg";
+import img8 from "@assets/galeria_8.jpg";
+import img9 from "@assets/galeria_9.jpg";
+import img10 from "@assets/galeria_10.jpg";
+import img11 from "@assets/galeria_11.jpg";
+import img12 from "@assets/galeria_12.jpg";
+import img13 from "@assets/galeria_13.jpg";
+import img14 from "@assets/galeria_14.jpg";
+import img15 from "@assets/galeria_15.jpg";
 
 // Placeholder images for variety using same assets but different crops/context conceptually
 const galleryImages = [
-  { src: heroImage, alt: "Plato Signature", span: "md:col-span-2 md:row-span-2" },
-  { src: interiorImage, alt: "Interior Restaurante", span: "md:col-span-1 md:row-span-1" },
-  { src: dessertImage, alt: "Postre Gourmet", span: "md:col-span-1 md:row-span-1" },
-  { src: chefImage, alt: "Nuestro Equipo", span: "md:col-span-1 md:row-span-2" },
-  { src: interiorImage, alt: "Ambiente", span: "md:col-span-1 md:row-span-1" },
-  { src: dessertImage, alt: "Detalles", span: "md:col-span-1 md:row-span-1" },
+  { src: img1, alt: "Delicias Honey Bees", span: "md:col-span-2 md:row-span-2" },
+  { src: img2, alt: "Ambiente acogedor", span: "md:col-span-1 md:row-span-1" },
+  { src: img3, alt: "Nuestros platos", span: "md:col-span-1 md:row-span-1" },
+  { src: img4, alt: "Experiencia culinaria", span: "md:col-span-1 md:row-span-2" },
+  { src: img5, alt: "Sabores locales", span: "md:col-span-1 md:row-span-1" },
+  { src: img6, alt: "Arte en el plato", span: "md:col-span-1 md:row-span-1" },
+  { src: img7, alt: "Momentos especiales", span: "md:col-span-1 md:row-span-1" },
+  { src: img8, alt: "Bebidas artesanales", span: "md:col-span-1 md:row-span-1" },
+  { src: img9, alt: "Nuestra cocina", span: "md:col-span-1 md:row-span-1" },
 ];
 
 export default function Gallery() {

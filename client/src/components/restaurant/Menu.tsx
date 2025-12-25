@@ -3,9 +3,19 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Download, Leaf, Flame, WheatOff } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import dessertImage from "@assets/generated_images/gourmet_dessert_with_honey.png";
+import dessertImage from "@assets/postre.jpg";
+import entradaImage from "@assets/entrada.jpg";
+import platoFuerteImage from "@assets/plato_fuerte.jpg";
+import bebidaImage from "@assets/bebida.jpg";
 
 type Category = "Entradas" | "Platos Fuertes" | "Postres" | "Bebidas";
+
+const categoryImages: Record<Category, string> = {
+  "Entradas": entradaImage,
+  "Platos Fuertes": platoFuerteImage,
+  "Postres": dessertImage,
+  "Bebidas": bebidaImage,
+};
 
 const menuItems = {
   "Entradas": [
@@ -111,15 +121,17 @@ export default function Menu() {
               <h4 className="font-serif text-xl font-bold mb-4 text-center">Recomendación del Chef</h4>
               <div className="relative aspect-square overflow-hidden rounded-lg mb-4">
                 <img 
-                  src={dessertImage} 
-                  alt="Featured Dessert" 
+                  src={categoryImages[activeCategory]} 
+                  alt={activeCategory} 
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                 />
                 <Badge className="absolute top-2 right-2 bg-primary text-primary-foreground">Destacado</Badge>
               </div>
-              <h5 className="font-bold text-lg mb-1">Pastel de Miel Ruso</h5>
+              <h5 className="font-bold text-lg mb-1">{activeCategory === "Postres" ? "Pastel de Miel Ruso" : `Especialidad: ${activeCategory}`}</h5>
               <p className="text-muted-foreground text-sm mb-4">
-                Nuestra especialidad de la casa. Diez capas finas de galleta infusionada con miel local, intercaladas con una crema suave y ligera.
+                {activeCategory === "Postres" 
+                  ? "Nuestra especialidad de la casa. Diez capas finas de galleta infusionada con miel local, intercaladas con una crema suave y ligera."
+                  : "Preparado con los ingredientes más frescos del día siguiendo la receta tradicional de Honey Bees."}
               </p>
               <Button className="w-full bg-secondary text-secondary-foreground hover:bg-secondary/90">
                 Ordenar Ahora

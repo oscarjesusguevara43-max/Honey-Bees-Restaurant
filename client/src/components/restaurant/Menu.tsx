@@ -19,25 +19,25 @@ const categoryImages: Record<Category, string> = {
 
 const menuItems = {
   "Entradas": [
-    { name: "Carpaccio de Remolacha", desc: "Remolachas asadas, queso de cabra, nueces garrapiñadas con miel", price: "$14", tags: ["veg", "gf"] },
-    { name: "Mejillones al Vapor", desc: "Vino blanco, ajo, hierbas frescas, servido con pan artesanal", price: "$18", tags: [] },
-    { name: "Sopa de Calabaza", desc: "Crema suave de calabaza local, toque de jengibre y semillas tostadas", price: "$12", tags: ["veg", "gf"] },
+    { name: "Carpaccio de Remolacha", desc: "Remolachas asadas, queso de cabra, nueces garrapiñadas con miel", price: "$15", tags: ["veg", "gf"] },
+    { name: "Mejillones al Vapor", desc: "Vino blanco, ajo, hierbas frescas, servido con pan artesanal", price: "$25", tags: [] },
+    { name: "Sopa de Calabaza", desc: "Crema suave de calabaza local, toque de jengibre y semillas tostadas", price: "$15", tags: ["veg", "gf"] },
   ],
   "Platos Fuertes": [
-    { name: "Pato Glaseado con Miel", desc: "Pechuga de pato, reducción de miel y balsámico, puré de chirivía", price: "$34", tags: ["gf"] },
-    { name: "Salmón del Atlántico", desc: "A la parrilla, salsa de eneldo y limón, espárragos salteados", price: "$30", tags: ["gf"] },
-    { name: "Risotto de Hongos Silvestres", desc: "Arroz arborio, mezcla de hongos locales, parmesano reggiano, aceite de trufa", price: "$26", tags: ["veg"] },
-    { name: "Filete Mignon", desc: "8oz de res local, mantequilla de hierbas, papas gratinadas", price: "$42", tags: [] },
+    { name: "Pato Glaseado con Miel", desc: "Pechuga de pato, reducción de miel y balsámico, puré de chirivía", price: "$35", tags: ["gf"] },
+    { name: "Salmón del Atlántico", desc: "A la parrilla, salsa de eneldo y limón, espárragos salteados", price: "$35", tags: ["gf"] },
+    { name: "Risotto de Hongos Silvestres", desc: "Arroz arborio, mezcla de hongos locales, parmesano reggiano, aceite de trufa", price: "$25", tags: ["veg"] },
+    { name: "Filete Mignon", desc: "8oz de res local, mantequilla de hierbas, papas gratinadas", price: "$35", tags: [] },
   ],
   "Postres": [
-    { name: "Pastel de Miel Ruso", desc: "Capas finas de galleta de miel y crema agria dulce", price: "$12", tags: ["veg"] },
-    { name: "Panna Cotta de Lavanda", desc: "Suave crema italiana infusionada con lavanda, compota de frutos rojos", price: "$10", tags: ["gf"] },
-    { name: "Mousse de Chocolate Oscuro", desc: "70% cacao, sal marina, crujiente de avellana", price: "$11", tags: ["veg", "gf"] },
+    { name: "Pastel de Miel Ruso", desc: "Capas finas de galleta de miel y crema agria dulce", price: "$15", tags: ["veg"] },
+    { name: "Panna Cotta de Lavanda", desc: "Suave crema italiana infusionada con lavanda, compota de frutos rojos", price: "$15", tags: ["gf"] },
+    { name: "Mousse de Chocolate Oscuro", desc: "70% cacao, sal marina, crujiente de avellana", price: "$15", tags: ["veg", "gf"] },
   ],
   "Bebidas": [
-    { name: "Honey Old Fashioned", desc: "Bourbon, jarabe de miel, amargo de angostura", price: "$14", tags: [] },
-    { name: "Limonada de Jengibre y Miel", desc: "Refrescante, hecha en casa", price: "$6", tags: ["veg"] },
-    { name: "Vino Blanco Local", desc: "Selección de viñedos de Nueva Escocia (Copa)", price: "$12", tags: [] },
+    { name: "Honey Old Fashioned", desc: "Bourbon, jarabe de miel, amargo de angostura", price: "$15", tags: [] },
+    { name: "Limonada de Jengibre y Miel", desc: "Refrescante, hecha en casa", price: "$15", tags: ["veg"] },
+    { name: "Vino Blanco Local", desc: "Selección de viñedos de Nueva Escocia (Copa)", price: "$15", tags: [] },
   ]
 };
 

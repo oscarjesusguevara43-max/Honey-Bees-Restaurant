@@ -1,4 +1,4 @@
-import chefImage from "@assets/generated_images/professional_chef_portrait.png";
+import chefImage from "@assets/chef_jesus_maria.jpg";
 import { Award, Clock, Users } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -22,13 +22,16 @@ export default function About() {
           >
             <h2 className="text-primary font-medium tracking-wide mb-2 uppercase text-sm">Nuestra Historia</h2>
             <h3 className="text-4xl font-serif font-bold text-foreground mb-6">
-              Pasión por la cocina, <br /> amor por lo local
+              Pasión por la cocina, amor por lo local
             </h3>
             <p className="text-muted-foreground mb-6 leading-relaxed">
-              Fundado en 2010, Honey Bees Restaurant nació del sueño de combinar la riqueza de los ingredientes locales de Nueva Escocia con técnicas culinarias refinadas. Nuestro nombre rinde homenaje a la dulzura natural y al trabajo duro, valores que impregnan cada aspecto de nuestro servicio.
+              Desde 2010, Honey Bees Restaurant ha sido la expresión viva de un sueño: fusionar la abundancia de los ingredientes locales de Nueva Escocia con la elegancia de la cocina refinada. Nuestro nombre no es casualidad; es un tributo a la dulzura natural y al esfuerzo incansable —valores que nos inspiran en cada plato, cada gesto, cada experiencia.
+            </p>
+            <p className="text-muted-foreground mb-6 leading-relaxed">
+              Para nosotros, la comida va más allá del simple acto de alimentarse. Es un lenguaje universal que nos conecta con la tierra, con nuestras raíces y entre nosotros. Cada creación que sale de nuestra cocina narra una historia: la del pescador que madruga en la costa, la del agricultor que cultiva con esmero, la de una comunidad que celebra su herencia culinaria con orgullo.
             </p>
             <p className="text-muted-foreground mb-8 leading-relaxed">
-              Creemos que la comida es más que sustento; es una forma de conectar con la tierra y entre nosotros. Cada plato cuenta una historia de productores locales, pescadores de la costa y la rica herencia culinaria de nuestra región, todo elevado con nuestro toque signature de miel dorada.
+              Todo ello se transforma en sabores auténticos, realzados con nuestro toque distintivo de miel dorada, símbolo de armonía, dedicación y sabor local.
             </p>
 
             <div className="grid grid-cols-3 gap-4 mb-8">
@@ -45,7 +48,7 @@ export default function About() {
 
             <div className="flex items-center gap-4">
               <div className="flex flex-col">
-                <span className="font-serif font-bold text-lg">Chef Alexander Honeycomb</span>
+                <span className="font-serif font-bold text-lg">Chef Jesús María</span>
                 <span className="text-muted-foreground text-sm">Chef Ejecutivo & Fundador</span>
               </div>
             </div>
@@ -62,8 +65,8 @@ export default function About() {
             <div className="absolute inset-0 bg-primary/10 -translate-x-4 translate-y-4 rounded-lg -z-10" />
             <img
               src={chefImage}
-              alt="Chef Alexander"
-              className="w-full h-[500px] object-cover rounded-lg shadow-xl"
+              alt="Chef Jesús María"
+              className="w-full h-[600px] object-cover rounded-lg shadow-xl"
             />
           </motion.div>
         </div>
